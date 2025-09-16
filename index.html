@@ -1,0 +1,153 @@
+<!DOCTYPE html> <!-- Indica que el documento es HTML5 -->
+<html lang="es"> <!-- Inicio del documento HTML, con idioma español -->
+
+<head> <!-- Encabezado de la página: metadatos, título, enlaces a CSS o JS -->
+  <meta charset="UTF-8"> <!-- Define la codificación de caracteres (UTF-8 soporta acentos y ñ) -->
+  <title>Bajoterra</title> <!-- Título que aparece en la pestaña del navegador -->
+</head>
+
+<body> <!-- Cuerpo del documento: aquí va el contenido visible de la página -->
+
+  <!-- ===== SECCIONES ===== -->
+  <header> <!-- Cabecera de la página -->
+    <h1>Bajoterra</h1> <!-- Título principal -->
+    <nav> <!-- Sección de navegación -->
+      <!-- Enlaces internos que llevan a secciones dentro de la misma página -->
+      <a href="#tabla">Tabla</a> | 
+      <a href="#multimedia">Multimedia</a> | 
+      <a href="#formulario">Formulario</a>
+    </nav>
+  </header>
+
+  <section id="intro"> <!-- Sección introductoria -->
+    <h2>¿Quieres conocer el Fandom?</h2>
+    <!-- Ejemplo de enlace externo que abre en otra pestaña -->
+    <p>Puedes visitar <a href="https://bajoterra.fandom.com/wiki/Wiki_Bajoterra" target="_blank">Slugterra</a> para más información.</p>
+  </section>
+
+  <!-- ===== TABLAS ===== -->
+  <section id="tabla"> <!-- Sección para mostrar una tabla -->
+    <h2>Top de babosas</h2>
+    <table border="1"> <!-- Tabla con borde -->
+      <tr> <!-- Fila de la tabla -->
+        <th>#</th> <!-- Celda de encabezado: columna 1 -->
+        <th>Nombre</th> <!-- Celda de encabezado: columna 2 -->
+      </tr>
+      <tr> <!-- Segunda fila -->
+        <td>1</td> <!-- Celda con dato -->
+        <td>Babosa Infierno</td> <!-- Celda con dato -->
+      </tr>
+      <tr> <!-- Tercera fila -->
+        <td>2</td> <!-- Celda con dato -->
+        <td>Babosa Toro</td> <!-- Celda con dato -->
+      </tr>
+      <tr> <!-- Tercera fila -->
+        <td>3</td> <!-- Celda con dato -->
+        <td>Babosa Fandango</td> <!-- Celda con dato -->
+      </tr>
+      <tr> <!-- Tercera fila -->
+        <td>4</td> <!-- Celda con dato -->
+        <td>Babosa Burbuja</td> <!-- Celda con dato -->
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===== MULTIMEDIA ===== -->
+  <section id="multimedia"> <!-- Sección de contenido multimedia -->
+    <h2>Babosas</h2>
+
+    <h3>Imagen</h3>
+    <!-- Imagen de internet de ejemplo con texto alternativo -->
+    <img src="Babosas.jpg" alt="Ejemplo de imagen">
+    <img src="Logo.jpg" alt="Este es un logo" width="300"> <!-- Imagen local de ejemplo con texto alternativo -->
+    <h3>Audio</h3>
+    <!-- Reproductor de audio con controles -->
+    <audio controls>
+      <source src="Bajoterra Intro HD!!.mp4" type="audio/mpeg"> <!-- Fuente del audio -->
+      Tu navegador no soporta el elemento de audio. <!-- Texto alternativo -->
+    </audio>
+
+    <h3>Video</h3>
+    <!-- Reproductor de video con controles y ancho fijo -->
+    <video controls width="320">
+      <source src="Bajoterra Intro HD!!.mp4" type="video/mp4"> <!-- Fuente del video -->
+      Tu navegador no soporta el elemento de video. <!-- Texto alternativo -->
+    </video>
+    <section>
+  <h2>Episodio de bajoterra</h2>
+
+  <!-- Iframe que incrusta el video -->
+  <iframe width="560" height="315"
+          src=""
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+  </iframe> <br>
+  <a href="https://youtu.be/dcmxiU--uuk?si=gLqEIy4yhNKF0cE2" target="_blank">
+  Ver video en YouTube
+</a>
+</section>
+
+
+  <!-- ===== FORMULARIOS ===== -->
+  <section id="formulario"> <!-- Sección de formularios -->
+    <h2>Formulario Bajoterra</h2>
+    <form> <!-- Inicio del formulario -->
+      
+      <!-- Campo de texto: obligatorio, entre 3 y 20 caracteres -->
+      <label for="nombre">Nombre:</label> <!--sirve para asociar un texto descriptivo al campo de entrada-->
+      <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="20"><br><br><!--crea el cuadro donde el usuario escribe-->
+
+      <!-- Campo de email: valida que el formato sea correcto -->
+      <label for="Babosa">Babosa: </label>
+      <input id="correo" name="babosa" required><br><br>
+
+      <!-- Campo de número: solo acepta entre 18 y 99 -->
+      <label for="edad">Caverna: </label>
+      <input type="number" id="edad" name="edad" min="1" max="99" required><br><br>
+
+      <!-- Campo de teléfono: valida con expresión regular (10 dígitos) -->
+      <label for="telefono">Nombre Caverna: </label>
+      <input  id="telefono" name="telefono"  ><br><br>
+
+      <p>Selecciona tu género:</p>
+
+       <div>
+    <input type="radio" id="masculino" name="genero" value="masculino">
+    <label for="masculino">Masculino</label>
+    </div>
+    <div>
+    <input type="radio" id="femenino" name="genero" value="femenino">
+    <label for="femenino">Femenino</label>
+    </div>
+    <div>
+    <input type="radio" id="otro" name="genero" value="otro">
+    <label for="otro">Otro</label>
+    </div>
+
+      <!-- Área de texto: permite escribir mensajes largos -->
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" name="mensaje"></textarea><br><br>
+
+      <!-- Botón para enviar el formulario -->
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- ===== OTRAS ETIQUETAS HTML5 ===== -->
+  <section id="extras"> <!-- Sección con etiquetas nuevas de HTML5 -->
+    <h2>Otras Etiquetas de HTML5</h2>
+   
+    <h3>Time</h3>
+    <!-- Representa una fecha con atributo datetime -->
+    <p>La fecha de hoy es <time datetime="2025-09-16">16 de septiembre de 2025</time>.</p>
+  </section>
+
+  <footer> <!-- Pie de página -->
+    <p>Ejemplo creado en HTML5 &copy; 2025</p> <!-- Texto con copyright -->
+  </footer>
+
+</body> <!-- Cierre del cuerpo -->
+
+</html> <!-- Cierre del documento HTML -->
